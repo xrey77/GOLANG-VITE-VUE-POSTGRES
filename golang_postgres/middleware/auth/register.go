@@ -42,6 +42,8 @@ func Register(c *gin.Context) {
 		Mobile:    user.Mobile,
 		Username:  user.Username,
 		Password:  hashPwd,
+		Role_id:   2,
+		Roles:     []models.Role{{ID: 2}},
 	}
 	res := db.Create(&userModel)
 	rec := res.RowsAffected
